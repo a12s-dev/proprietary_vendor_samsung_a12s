@@ -1,99 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="vendor_samsung_a12s">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="100%" role="img" aria-label="vendor_samsung_a12s">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1d1118"/>
-      <stop offset="100%" stop-color="#361629"/>
-    </linearGradient>
-    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff9ec6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff9ec6" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#ff9ec6" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff9ec6"/>
-      <stop offset="60%" stop-color="#73234c"/>
-      <stop offset="100%" stop-color="#361629"/>
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="216" rx="26"/>
-    </clipPath>
+    <clipPath id="c"><rect width="1000" height="200" rx="34"/></clipPath>
   </defs>
   <style>
-    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Cantarell, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .title { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; fill: #fff1f7; }
-    .sub { font-size: 20px; font-weight: 450; fill: #deb4c7; }
-    .tag { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; fill: #ff9ec6; }
-    .cta { font-size: 13.5px; font-weight: 600; fill: #fff1f7; }
-    .m-spin { animation: spin 30s linear infinite; transform-box: fill-box; transform-origin: center; }
-    .m-spin-rev { animation: spinRev 22s linear infinite; transform-box: fill-box; transform-origin: center; }
-    .m-float { animation: floatY 4.8s ease-in-out infinite; }
-    .m-float-d { animation: floatY 5.6s ease-in-out infinite 1.2s; }
-    .m-pulse { animation: pulse 3.2s ease-in-out infinite; }
-    .m-pulse-d { animation: pulse 3.8s ease-in-out infinite 1.4s; }
-    .m-dash { animation: dashMove 9s linear infinite; }
-    .m-dash-rev { animation: dashMoveRev 11s linear infinite; }
-    .m-drift { animation: driftX 10s ease-in-out infinite; }
-    .m-drift-slow { animation: driftX 14s ease-in-out infinite reverse; }
-    .m-bar { animation: barWave 2.6s ease-in-out infinite; }
-    .m-breathe { animation: breathe 7s ease-in-out infinite; }
-    .m-breathe-d { animation: breathe 8.5s ease-in-out infinite 1.5s; }
-    .sheen { animation: sheenSweep 7.5s ease-in-out infinite; }
-    .dot-live { animation: liveDot 2.4s ease-in-out infinite; }
+    .f { font-family: "Google Sans Flex", "Google Sans", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .kicker { font-size: 15px; font-weight: 600; fill: #ffdad9; opacity: 0.86; }
+    .title { font-size: 40px; font-weight: 700; letter-spacing: -0.025em; fill: #ffdad9; }
+    .desc { font-size: 17px; font-weight: 400; fill: #ffdad9; opacity: 0.90; }
+    .spin-decor { animation: spin 42s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .rock-icon { animation: iconRock 7.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-    @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.78; } }
-    @keyframes dashMove { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -320; } }
-    @keyframes dashMoveRev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 280; } }
-    @keyframes driftX { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-28px); } }
-    @keyframes barWave { 0%, 100% { transform: scaleY(0.55); opacity: 0.28; } 50% { transform: scaleY(1); opacity: 0.65; } }
-    @keyframes breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.09); } }
-    @keyframes sheenSweep { 0% { transform: translateX(-420px); } 45%, 100% { transform: translateX(1320px); } }
-    @keyframes liveDot { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    @media (max-width: 680px) {
-      .title { font-size: 50px; }
-      .sub { font-size: 22px; }
-      .cta-pill { display: none; }
+    @keyframes iconRock { 0%, 100% { transform: rotate(0deg) scale(1); } 50% { transform: rotate(12deg) scale(1.04); } }
+    @media (max-width: 600px) {
+      .title { font-size: 44px; }
+      .desc { font-size: 18.5px; }
     }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
     }
   </style>
-
-  <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="1196" height="216" rx="26" fill="url(#bgGrad)"/>
-    
-        <g transform="translate(1045, 110)" opacity="0.55">
-          <rect class="m-spin" x="-64" y="-64" width="128" height="128" rx="18" fill="none" stroke="#ff9ec6" stroke-width="1.4" opacity="0.45"/>
-          <rect class="m-spin-rev" x="-42" y="-42" width="84" height="84" rx="12" fill="#73234c" opacity="0.45" stroke="#ff9ec6" stroke-width="1.2"/>
-          <rect x="-18" y="-18" width="36" height="36" rx="6" fill="#ff9ec6" opacity="0.35" transform="rotate(45)"/>
-        </g>
-    <rect x="0" y="214" width="1200" height="6" fill="url(#barGrad)" opacity="0.85"/>
-    <rect class="sheen" x="0" y="0" width="260" height="220" fill="url(#sheenGrad)" transform="skewX(-20)"/>
-
-    <!-- Animated Emblem -->
-    <g class="m-float">
-      <rect x="42" y="74" width="72" height="72" rx="20" fill="#73234c" stroke="#ff9ec6" stroke-opacity="0.45" stroke-width="1.5"/>
-      <g transform="translate(60, 92) scale(1.5)" fill="#ff9ec6" color="#ff9ec6">
-        <path d="M12 2l9 5v10l-9 5-9-5V7l9-5zm0 2.3L5.5 7.9 12 11.5l6.5-3.6L12 4.3zM5 9.8v6l6 3.3v-6L5 9.8zm14 0l-6 3.3v6l6-3.3v-6z"/>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="200" rx="34" fill="#6b2029"/>
+    <g transform="translate(885, 35)">
+      <g class="spin-decor">
+        <path d="M0,-50 C16,-50 24,-34 18,-20 C34,-26 50,-16 50,0 C50,16 34,26 18,20 C24,34 16,50 0,50 C-16,50 -24,34 -18,20 C-34,26 -50,16 -50,0 C-50,-16 -34,-26 -18,-20 C-24,-34 -16,-50 0,-50 Z" transform="scale(3.7)" fill="#f28b8e" opacity="0.17"/>
       </g>
     </g>
-
-    <!-- Title Block -->
-    <g class="font">
-      <text x="144" y="68" class="mono tag">VENDOR · EVOLUTION-24.0</text>
-      <text x="144" y="120" class="title">vendor_samsung_a12s</text>
-      <text x="144" y="158" class="sub">Device-specific Samsung Galaxy A12s (SM-A127F) blobs</text>
+    <g transform="translate(80, 100)">
+      <g class="rock-icon">
+        <path d="M0,-50 L38,-22 L46,16 L18,48 L-18,48 L-46,16 L-38,-22 Z" transform="scale(0.84)" fill="#f28b8e"/>
+      </g>
+      <g transform="translate(-18, -18) scale(1.5)" fill="#470712"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5zm0 2.3L5.5 7.9 12 11.5l6.5-3.6L12 4.3zM5 9.8v6l6 3.3v-6L5 9.8zm14 0l-6 3.3v6l6-3.3v-6z"/></g>
     </g>
-
-    <!-- Clickable Site Pill -->
-    <g class="cta-pill" transform="translate(974, 168)">
-      <rect x="0" y="0" width="202" height="32" rx="16" fill="#1d1118" fill-opacity="0.82" stroke="#632445" stroke-width="1.2"/>
-      <circle class="dot-live" cx="18" cy="16" r="4.5" fill="#ff9ec6"/>
-      <text x="32" y="20.5" class="mono cta">projects / a12s ↗</text>
+    <g class="f">
+      <text x="148" y="64" class="kicker">Samsung Galaxy A12 (a12s) · Vendor blobs</text>
+      <text x="148" y="112" class="title">vendor_samsung_a12s</text>
+      <text x="148" y="146" class="desc">Device-specific proprietary firmware &amp; libraries for SM-A127F</text>
+    </g>
+    <g transform="translate(932, 22)">
+      <circle cx="22" cy="22" r="22" fill="rgba(255, 218, 217, 0.14)"/>
+      <g transform="translate(10, 10)" fill="#ffdad9"><path d="M6 17.6L14.6 9H7V7h11v11h-2v-7.6L7.4 19 6 17.6z"/></g>
     </g>
   </g>
-
-  <rect x="2" y="2" width="1196" height="216" rx="26" fill="none" stroke="#632445" stroke-width="2"/>
 </svg>
